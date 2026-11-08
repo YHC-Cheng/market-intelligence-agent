@@ -24,9 +24,9 @@
     "topic": "ProductObservation",
     "published_date": "",
     "first_seen": "2026-05-14",
-    "last_seen": "2026-11-01",
-    "content_hash": "768cae440a1dbc3c700c68698e67f745140b23b770662f308a0fab0c37d09cb5",
-    "seen_count": 59,
+    "last_seen": "2026-11-08",
+    "content_hash": "8267e008dddfe99116e69438e367346a621fe276d3e7fd11114ec47c0c7079ea",
+    "seen_count": 61,
     "last_freshness_status": "repeated"
   },
   "https://www.ecloudvalley.com/": {
@@ -39,9 +39,9 @@
     "topic": "ProductObservation",
     "published_date": "",
     "first_seen": "2026-05-14",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "ec7fdda8b14abfc79796a8937f11fd96c1935fb9b16697b8439c5083dedd2099",
-    "seen_count": 32,
+    "seen_count": 33,
     "last_freshness_status": "repeated"
   },
   "https://www.finops.org/insights/finops-for-data-center-focus/": {
@@ -159,10 +159,10 @@
     "topic": "FinOps",
     "published_date": "",
     "first_seen": "2026-05-17",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "39e5d020bf710437ae987a5a5f4ea09a6143530fc47ab65ace9e7691c9c2f696",
-    "seen_count": 27,
-    "last_freshness_status": "updated"
+    "seen_count": 28,
+    "last_freshness_status": "repeated"
   },
   "https://openai.com/index/malta-chatgpt-plus-partnership": {
     "title": "OpenAI and Malta partner to bring ChatGPT Plus to all citizens",
@@ -909,9 +909,9 @@
     "topic": "ProductObservation",
     "published_date": "",
     "first_seen": "2026-05-31",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "ccc95ec119e94c530a140ff2420c459cb2f5bf410616c1353e5e2fe52e00114e",
-    "seen_count": 23,
+    "seen_count": 24,
     "last_freshness_status": "repeated"
   },
   "https://openai.com/index/endava-frontiers": {
@@ -975,7 +975,7 @@
     "last_freshness_status": "new"
   },
   "https://cloud.google.com/blog/products/ai-machine-learning/what-google-cloud-announced-in-ai-this-month": {
-    "title": "What Google Cloud announced in AI this month",
+    "title": "AI & Machine LearningWhat Google Cloud announced in AI this monthBy Andrea Morange • 33-minute read",
     "url": "https://cloud.google.com/blog/products/ai-machine-learning/what-google-cloud-announced-in-ai-this-month",
     "source": "Google Cloud Blog",
     "source_category": "cloud_provider",
@@ -984,10 +984,10 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-06-07",
-    "last_seen": "2026-06-07",
-    "content_hash": "5b90cfa371e7c5706e12cdbf5b0257dce9d284c42da55fff74896ca79ca5c381",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "last_seen": "2026-11-08",
+    "content_hash": "30b4781ed8dc1a0735a520ae0722e3711266f17b0bf0e1b21a06181b65460df8",
+    "seen_count": 2,
+    "last_freshness_status": "updated"
   },
   "https://cloud.google.com/blog/topics/developers-practitioners/scaling-ai-agents-a-step-by-step-guide-to-deploying-adk-on-gke-autopilot": {
     "title": "Developers & PractitionersScaling AI Agents: A Step-by-Step Guide to Deploying ADK on GKE AutopilotBy Abdel Sghiouar • 11-minute read",
@@ -3204,9 +3204,9 @@
     "topic": "FinOps",
     "published_date": "2026-08-25",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "4711957057a02d54a93eecb47031dc28a3a8f315705216b05eb2a6dd7ae85664",
-    "seen_count": 10,
+    "seen_count": 11,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/linear-notion-github-mcp": {
@@ -4284,9 +4284,9 @@
     "topic": "FinOps",
     "published_date": "2026-10-06",
     "first_seen": "2026-10-11",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "e88d98f97b3b4780895f001d792c99d5dfd3249f1b1aca11b181777e8d577368",
-    "seen_count": 4,
+    "seen_count": 5,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/litellm-token-allocation": {
@@ -4464,9 +4464,9 @@
     "topic": "FinOps",
     "published_date": "2026-10-18",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "fac473bfe13fcba504467b62a530eed72278557d730c88ac5578a5fd3b8bb1f8",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/kpi-dashboard-widgets": {
@@ -4479,9 +4479,9 @@
     "topic": "ProductObservation",
     "published_date": "2026-10-15",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "e419d963f7055905348b093194188c7b48eb9bf2704509f23eb804089d257961",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/openrouter-cost-management": {
@@ -4554,9 +4554,9 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-10-25",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "7b4586999e1f24434fbcd2b29288779433e38476600eb3fcfe12d88e38510eb7",
-    "seen_count": 2,
+    "seen_count": 3,
     "last_freshness_status": "repeated"
   },
   "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
@@ -4569,9 +4569,9 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-10-25",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "8d6794b1f18e3915c33592c277e5225518acc0709ca9e53cacba61cfb0aa6fce",
-    "seen_count": 2,
+    "seen_count": 3,
     "last_freshness_status": "repeated"
   },
   "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
@@ -4599,10 +4599,10 @@
     "topic": "AI",
     "published_date": "2026-10-22",
     "first_seen": "2026-10-25",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "674ff4b2344625e08011264ad64adf9bc6febb1ca8f3a92b8704f119339416ed",
-    "seen_count": 2,
-    "last_freshness_status": "repeated"
+    "seen_count": 3,
+    "last_freshness_status": "old"
   },
   "https://azure.microsoft.com/en-us/blog/designing-for-sovereign-ai-a-shared-foundation-from-edge-to-cloud/": {
     "title": "Designing for sovereign AI: A shared foundation from edge to cloud",
@@ -4644,10 +4644,10 @@
     "topic": "ProductObservation",
     "published_date": "2026-10-22",
     "first_seen": "2026-10-25",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "bc84f1a1115f6e0784c73dac30cf08511e18c3befd67f164a9ae6938f4f5357c",
-    "seen_count": 2,
-    "last_freshness_status": "repeated"
+    "seen_count": 3,
+    "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/ramp": {
     "title": "Vantage Now Integrates with Ramp",
@@ -4659,10 +4659,10 @@
     "topic": "ProductObservation",
     "published_date": "2026-10-20",
     "first_seen": "2026-10-25",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "ae0f0a83a45cc4998721545f8c352277b42669cfb69521c2ad4d30c759e36ed1",
-    "seen_count": 2,
-    "last_freshness_status": "repeated"
+    "seen_count": 3,
+    "last_freshness_status": "old"
   },
   "https://openai.com/index/helping-websites-express-ai-training-preferences": {
     "title": "Making it easier for websites to express AI training preferences",
@@ -4719,10 +4719,10 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "40b191135a1697653f30083fcf972a9d81475a2517eeae0277fa1e86cad8d08a",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
     "title": "AI for Science expands to foundations and research institutions",
@@ -4734,10 +4734,10 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "624b77d71767935108b78c50b2e0e80d3bcbecd925947911f5c1cd0e74b70746",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://www.anthropic.com/news/expanding-partnership-gsa": {
     "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
@@ -4749,10 +4749,10 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "18ab71192a977d3722a7ffa847893cadaa07680c23114eb292b9b84c84b39939",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://cloud.google.com/blog/topics/training-certifications/new-gemini-courses-for-financial-services-and-legal-teams": {
     "title": "New Gemini courses for financial services and legal teams",
@@ -4794,10 +4794,10 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "7cacf05fd7ebdc188905fe3db657c4d045e42ca8280de144baf4d9d7f1c1daa7",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-polly-generative-engine-torchneuron-for-trainium-and-more-october-26-2026/": {
     "title": "AWS Weekly Roundup: Amazon Polly Generative engine, TorchNeuron for Trainium, and more (October 26, 2026)",
@@ -4809,10 +4809,10 @@
     "topic": "AI",
     "published_date": "2026-10-26",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "cc15d7d9f467f4cad3c68a291fcd0636ea3af5e8c4436a5953c014a6cf0438db",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://azure.microsoft.com/en-us/blog/azure-cloud-hsm-hardware-audit-logging-verifiable-audit-trails-for-security-and-compliance/": {
     "title": "Azure Cloud HSM Hardware Audit Logging: Verifiable audit trails for security and compliance",
@@ -4869,10 +4869,10 @@
     "topic": "FinOps",
     "published_date": "2026-10-25",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "9a65c123ae4965610489a5c1633122855e5e025d48b09dd89e5f4ab4e3733b08",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/github-copilot-costs-by-user": {
     "title": "Vantage Expands the GitHub Integration with Copilot Costs by User",
@@ -4884,10 +4884,10 @@
     "topic": "ProductObservation",
     "published_date": "2026-10-28",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-01",
+    "last_seen": "2026-11-08",
     "content_hash": "c9c66fbf735a197568435050a19092c878b84083a6cfeaaca87525ac8528960d",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://www.cloudzero.com/blog/webinar-recap-fy2027-ai-budgets/": {
     "title": "Webinar recap: FY2027 AI budgets and how finance leaders plan",
@@ -4901,6 +4901,186 @@
     "first_seen": "2026-11-01",
     "last_seen": "2026-11-01",
     "content_hash": "4dac80c8a400c3bfe33929b144bf111979d195fde1e04e70eeda56209fb4b484",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://openai.com/index/partnering-with-hacktron": {
+    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+    "url": "https://openai.com/index/partnering-with-hacktron",
+    "source": "OpenAI News RSS",
+    "source_category": "official_ai",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-06",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": {
+    "title": "Measuring how AI agents handle everyday wet-lab science",
+    "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+    "source": "OpenAI News RSS",
+    "source_category": "official_ai",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-06",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://openai.com/index/australian-universities-ai-native-graduates": {
+    "title": "Australian universities are creating AI-native graduates",
+    "url": "https://openai.com/index/australian-universities-ai-native-graduates",
+    "source": "OpenAI News RSS",
+    "source_category": "official_ai",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-05",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://openai.com/index/cultfit-builds-with-codex": {
+    "title": "Cult.fit builds operational muscle with Codex",
+    "url": "https://openai.com/index/cultfit-builds-with-codex",
+    "source": "OpenAI News RSS",
+    "source_category": "official_ai",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-05",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/gemini-omni-1-2-flash-generally-available": {
+    "title": "Gemini Omni 1.2 Flash: Fast, cost-effective, and reliable video generation and editing now generally available",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-omni-1-2-flash-generally-available",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "7ac70504fa7d3fcabbe0bbc27d3403d63f216f40d0a4df2bfb721ba966c0dfd2",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/introducing-physical-engineerings-last-exam-for-agents": {
+    "title": "AI & Machine LearningIntroducing Physical-Engineering’s Last Exam for agentsBy Google AI & Infrastructure • 4-minute read",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-physical-engineerings-last-exam-for-agents",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "d7d8e1be84a64b2ba991206560ada9be23d1dcd668a82b60a63b5e297a148b76",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/products/containers-kubernetes/open-infrastructure-for-autonomous-agents-comes-to-cncf": {
+    "title": "Containers & KubernetesPowering open infrastructure for autonomous agentsBy Drew Bradstock • 11-minute read",
+    "url": "https://cloud.google.com/blog/products/containers-kubernetes/open-infrastructure-for-autonomous-agents-comes-to-cncf",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "c659cb116a84bdebaee5b8c2e32486600fce223bb4bae806bc4d536979d92e30",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032": {
+    "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
+    "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
+    "source": "Microsoft Azure Blog RSS",
+    "source_category": "cloud_provider",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-06",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "08e4f51c314882f02fe7ee95532f15cd076c508ec56aa1b2b7b27f3be8ca44be",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/": {
+    "title": "Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads",
+    "url": "https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/",
+    "source": "Microsoft Azure Blog RSS",
+    "source_category": "cloud_provider",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-04",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "259f4a8d18fe3c386ea892ca1c78bb8424affe893c8cc22d6a8ddc9564585894",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.wired.com/sponsored/story/the-platform-behind-the-next-ai-breakthrough/": {
+    "title": "The Platform Behind the Next AI Breakthrough",
+    "url": "https://www.wired.com/sponsored/story/the-platform-behind-the-next-ai-breakthrough/",
+    "source": "Microsoft Azure Blog RSS",
+    "source_category": "cloud_provider",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-02",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "1fb4c039385eb3c8549e9883cba69e34f4557c25df495f13f455e63b19f13882",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.vantage.sh/blog/deepgram-cost-management": {
+    "title": "Vantage Launches Support for Deepgram Costs",
+    "url": "https://www.vantage.sh/blog/deepgram-cost-management",
+    "source": "Vantage Blog",
+    "source_category": "competitor_product",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "ProductObservation",
+    "published_date": "2026-11-03",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "d4cde522fffd2f8bbdf22dab79e92a71fafef1c86035feb9e01bcef93a07df5a",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.cloudzero.com/blog/ai-cost-visibility/": {
+    "title": "AI cost visibility: how to see AI spend as it happens (2027)",
+    "url": "https://www.cloudzero.com/blog/ai-cost-visibility/",
+    "source": "CloudZero Blog",
+    "source_category": "competitor_product",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "ProductObservation",
+    "published_date": "",
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-11-08",
+    "content_hash": "f3c771a2493c724af38fcd02907374302c8cfe2b65839bcb43055ff215793b50",
     "seen_count": 1,
     "last_freshness_status": "new"
   }

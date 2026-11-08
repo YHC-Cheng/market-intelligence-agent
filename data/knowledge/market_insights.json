@@ -780,5 +780,29 @@
     "slide_path": "outputs/slides/slide_draft.md",
     "related_sources": [],
     "created_at": "2026-11-01T21:34:07"
+  },
+  "AI_2026-W45": {
+    "topic": "AI",
+    "week": "2026-W45",
+    "report_path": "outputs/reports/market_analysis_report.md",
+    "slide_path": "outputs/slides/slide_draft.md",
+    "related_sources": [],
+    "created_at": "2026-11-08T21:23:37"
+  },
+  "FinOps_2026-W45": {
+    "topic": "FinOps",
+    "week": "2026-W45",
+    "report_path": "outputs/reports/market_analysis_report.md",
+    "slide_path": "outputs/slides/slide_draft.md",
+    "related_sources": [],
+    "created_at": "2026-11-08T21:28:51"
+  },
+  "ProductObservation_2026-W45": {
+    "topic": "ProductObservation",
+    "week": "2026-W45",
+    "report_path": "outputs/reports/market_analysis_report.md",
+    "slide_path": "outputs/slides/slide_draft.md",
+    "related_sources": [],
+    "created_at": "2026-11-08T21:33:56"
   }
 }
