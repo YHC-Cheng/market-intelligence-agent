@@ -24,9 +24,9 @@
     "topic": "ProductObservation",
     "published_date": "",
     "first_seen": "2026-05-14",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "8267e008dddfe99116e69438e367346a621fe276d3e7fd11114ec47c0c7079ea",
-    "seen_count": 61,
+    "seen_count": 63,
     "last_freshness_status": "repeated"
   },
   "https://www.ecloudvalley.com/": {
@@ -39,9 +39,9 @@
     "topic": "ProductObservation",
     "published_date": "",
     "first_seen": "2026-05-14",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "ec7fdda8b14abfc79796a8937f11fd96c1935fb9b16697b8439c5083dedd2099",
-    "seen_count": 33,
+    "seen_count": 34,
     "last_freshness_status": "repeated"
   },
   "https://www.finops.org/insights/finops-for-data-center-focus/": {
@@ -159,9 +159,9 @@
     "topic": "FinOps",
     "published_date": "",
     "first_seen": "2026-05-17",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "39e5d020bf710437ae987a5a5f4ea09a6143530fc47ab65ace9e7691c9c2f696",
-    "seen_count": 28,
+    "seen_count": 29,
     "last_freshness_status": "repeated"
   },
   "https://openai.com/index/malta-chatgpt-plus-partnership": {
@@ -3204,9 +3204,9 @@
     "topic": "FinOps",
     "published_date": "2026-08-25",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "4711957057a02d54a93eecb47031dc28a3a8f315705216b05eb2a6dd7ae85664",
-    "seen_count": 11,
+    "seen_count": 12,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/linear-notion-github-mcp": {
@@ -4284,9 +4284,9 @@
     "topic": "FinOps",
     "published_date": "2026-10-06",
     "first_seen": "2026-10-11",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "e88d98f97b3b4780895f001d792c99d5dfd3249f1b1aca11b181777e8d577368",
-    "seen_count": 5,
+    "seen_count": 6,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/litellm-token-allocation": {
@@ -4365,7 +4365,7 @@
     "last_freshness_status": "new"
   },
   "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud": {
-    "title": "Gemini 4 Argon available on Google Cloud, built to help solve your business’ hardest problems",
+    "title": "AI & Machine LearningGemini 4 Argon available on Google Cloud, built to help solve your business’ hardest problemsBy Michael Gerstenhaber • 6-minute read",
     "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud",
     "source": "Google Cloud Blog",
     "source_category": "cloud_provider",
@@ -4374,10 +4374,10 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-10-18",
-    "content_hash": "2ff43ca7ac8c76df7aee72c36fa02bb64d69de39458343e0b91eeda111470e62",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "last_seen": "2026-11-15",
+    "content_hash": "fb69eb4063f0113511464f951185c5ee19a85115d584876819c5a061def97802",
+    "seen_count": 2,
+    "last_freshness_status": "updated"
   },
   "https://cloud.google.com/blog/topics/startups/what-the-gemini-agent-means-for-startups": {
     "title": "Small and Medium BusinessesWhat the Gemini agent means for startupsBy Darren Mowry • 6-minute read",
@@ -4464,9 +4464,9 @@
     "topic": "FinOps",
     "published_date": "2026-10-18",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "fac473bfe13fcba504467b62a530eed72278557d730c88ac5578a5fd3b8bb1f8",
-    "seen_count": 4,
+    "seen_count": 5,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/kpi-dashboard-widgets": {
@@ -4554,9 +4554,9 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-10-25",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "7b4586999e1f24434fbcd2b29288779433e38476600eb3fcfe12d88e38510eb7",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "repeated"
   },
   "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
@@ -4719,9 +4719,9 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "40b191135a1697653f30083fcf972a9d81475a2517eeae0277fa1e86cad8d08a",
-    "seen_count": 2,
+    "seen_count": 3,
     "last_freshness_status": "repeated"
   },
   "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
@@ -4734,9 +4734,9 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "624b77d71767935108b78c50b2e0e80d3bcbecd925947911f5c1cd0e74b70746",
-    "seen_count": 2,
+    "seen_count": 3,
     "last_freshness_status": "repeated"
   },
   "https://www.anthropic.com/news/expanding-partnership-gsa": {
@@ -4749,9 +4749,9 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "18ab71192a977d3722a7ffa847893cadaa07680c23114eb292b9b84c84b39939",
-    "seen_count": 2,
+    "seen_count": 3,
     "last_freshness_status": "repeated"
   },
   "https://cloud.google.com/blog/topics/training-certifications/new-gemini-courses-for-financial-services-and-legal-teams": {
@@ -4809,10 +4809,10 @@
     "topic": "AI",
     "published_date": "2026-10-26",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "cc15d7d9f467f4cad3c68a291fcd0636ea3af5e8c4436a5953c014a6cf0438db",
-    "seen_count": 2,
-    "last_freshness_status": "repeated"
+    "seen_count": 3,
+    "last_freshness_status": "old"
   },
   "https://azure.microsoft.com/en-us/blog/azure-cloud-hsm-hardware-audit-logging-verifiable-audit-trails-for-security-and-compliance/": {
     "title": "Azure Cloud HSM Hardware Audit Logging: Verifiable audit trails for security and compliance",
@@ -4869,9 +4869,9 @@
     "topic": "FinOps",
     "published_date": "2026-10-25",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "9a65c123ae4965610489a5c1633122855e5e025d48b09dd89e5f4ab4e3733b08",
-    "seen_count": 2,
+    "seen_count": 3,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/github-copilot-costs-by-user": {
@@ -4884,10 +4884,10 @@
     "topic": "ProductObservation",
     "published_date": "2026-10-28",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "c9c66fbf735a197568435050a19092c878b84083a6cfeaaca87525ac8528960d",
-    "seen_count": 2,
-    "last_freshness_status": "repeated"
+    "seen_count": 3,
+    "last_freshness_status": "old"
   },
   "https://www.cloudzero.com/blog/webinar-recap-fy2027-ai-budgets/": {
     "title": "Webinar recap: FY2027 AI budgets and how finance leaders plan",
@@ -4965,7 +4965,7 @@
     "last_freshness_status": "new"
   },
   "https://cloud.google.com/blog/products/ai-machine-learning/gemini-omni-1-2-flash-generally-available": {
-    "title": "Gemini Omni 1.2 Flash: Fast, cost-effective, and reliable video generation and editing now generally available",
+    "title": "AI & Machine LearningGemini Omni 1.2 Flash: Fast, cost-effective, and reliable video generation and editing now generally availableBy John Nack • 4-minute read",
     "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-omni-1-2-flash-generally-available",
     "source": "Google Cloud Blog",
     "source_category": "cloud_provider",
@@ -4974,10 +4974,10 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
-    "content_hash": "7ac70504fa7d3fcabbe0bbc27d3403d63f216f40d0a4df2bfb721ba966c0dfd2",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "last_seen": "2026-11-15",
+    "content_hash": "c068b8829db97dca39d827166ca4f6292c1d5bc6b41f9c9a8592353b9ca6ee6d",
+    "seen_count": 2,
+    "last_freshness_status": "updated"
   },
   "https://cloud.google.com/blog/products/ai-machine-learning/introducing-physical-engineerings-last-exam-for-agents": {
     "title": "AI & Machine LearningIntroducing Physical-Engineering’s Last Exam for agentsBy Google AI & Infrastructure • 4-minute read",
@@ -5019,10 +5019,10 @@
     "topic": "AI",
     "published_date": "2026-11-06",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "08e4f51c314882f02fe7ee95532f15cd076c508ec56aa1b2b7b27f3be8ca44be",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/": {
     "title": "Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads",
@@ -5034,10 +5034,10 @@
     "topic": "AI",
     "published_date": "2026-11-04",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "259f4a8d18fe3c386ea892ca1c78bb8424affe893c8cc22d6a8ddc9564585894",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://www.wired.com/sponsored/story/the-platform-behind-the-next-ai-breakthrough/": {
     "title": "The Platform Behind the Next AI Breakthrough",
@@ -5049,10 +5049,10 @@
     "topic": "AI",
     "published_date": "2026-11-02",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "1fb4c039385eb3c8549e9883cba69e34f4557c25df495f13f455e63b19f13882",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://www.vantage.sh/blog/deepgram-cost-management": {
     "title": "Vantage Launches Support for Deepgram Costs",
@@ -5064,10 +5064,10 @@
     "topic": "ProductObservation",
     "published_date": "2026-11-03",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-15",
     "content_hash": "d4cde522fffd2f8bbdf22dab79e92a71fafef1c86035feb9e01bcef93a07df5a",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://www.cloudzero.com/blog/ai-cost-visibility/": {
     "title": "AI cost visibility: how to see AI spend as it happens (2027)",
@@ -5081,6 +5081,186 @@
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
     "content_hash": "f3c771a2493c724af38fcd02907374302c8cfe2b65839bcb43055ff215793b50",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://openai.com/business/customer-stories/shield": {
+    "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+    "url": "https://openai.com/business/customer-stories/shield",
+    "source": "OpenAI News RSS",
+    "source_category": "official_ai",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-13",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://openai.com/business/customer-stories/amplitude": {
+    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+    "url": "https://openai.com/business/customer-stories/amplitude",
+    "source": "OpenAI News RSS",
+    "source_category": "official_ai",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-12",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://openai.com/business/customer-stories/gondola": {
+    "title": "Gondola doubles revenue as its team builds more with Codex",
+    "url": "https://openai.com/business/customer-stories/gondola",
+    "source": "OpenAI News RSS",
+    "source_category": "official_ai",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-12",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://openai.com/business/customer-stories/holidays-extras-codex": {
+    "title": "Holiday Extras is rethinking what it can build with Codex",
+    "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+    "source": "OpenAI News RSS",
+    "source_category": "official_ai",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-12",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.anthropic.com/news/roadshow-launch": {
+    "title": "Anthropic launches roadshow for proposed initial public offering",
+    "url": "https://www.anthropic.com/news/roadshow-launch",
+    "source": "Anthropic News / Blog",
+    "source_category": "official_ai",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "80fc09af6860c7e538159bd96c5f0e6ee02f6914a975f65ee083a758d2a0015e",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-healthcare": {
+    "title": "Introducing Gemini for healthcare",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-healthcare",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "8b9df45aebf4145503d988249bbe7b99fb335e35b046f2cfae0a965809d34279",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max": {
+    "title": "AI infrastructureOur newest TPUs: 8tx and 8i Max, built for the agentic eraBy Amin Vahdat • 8-minute read",
+    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "bd6d5a93dd9e4eea604e4bf325377d7f22f18e6b14ae4bf43250a8e1be6693c3",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/topics/training-certifications/google-cloud-agentic-architect-certification-dont-just-prompt-ai-design-it": {
+    "title": "Training and CertificationsDon’t just prompt AI — architect it: Introducing the Professional Agentic Architect CertificationBy Gary Eimerman • 4-minute read",
+    "url": "https://cloud.google.com/blog/topics/training-certifications/google-cloud-agentic-architect-certification-dont-just-prompt-ai-design-it",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "fd3593dce6b838619fddfddf65de5b79a77c86a4caf4d47d88aa57bf82d407ac",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/": {
+    "title": "Test your applications against AWS locally with AWS Emulator",
+    "url": "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/",
+    "source": "AWS Blog RSS",
+    "source_category": "cloud_provider",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-11",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "54b89a19f8ecf661bf7b553153b984318bf58c6206ac367f2382f68f6315f8ae",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.vantage.sh/blog/coreweave-cost-management": {
+    "title": "Vantage Launches Support for CoreWeave Costs in Public Preview",
+    "url": "https://www.vantage.sh/blog/coreweave-cost-management",
+    "source": "Vantage Blog",
+    "source_category": "competitor_product",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "ProductObservation",
+    "published_date": "2026-11-12",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "ca4556004018726bd88eb60ddb617bf3291c47d9803eb31424989ce971c6e708",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.vantage.sh/blog/togetherai-cost-management": {
+    "title": "Vantage Launches Support for Together.ai Costs",
+    "url": "https://www.vantage.sh/blog/togetherai-cost-management",
+    "source": "Vantage Blog",
+    "source_category": "competitor_product",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "ProductObservation",
+    "published_date": "2026-11-11",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "10b0784c74c3655e89805ef5d600d91ba16681610215a431887b86b1ca2cdece",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.vantage.sh/blog/chatgpt-enterprise-costs": {
+    "title": "Vantage Expands the OpenAI Integration with ChatGPT Enterprise Costs",
+    "url": "https://www.vantage.sh/blog/chatgpt-enterprise-costs",
+    "source": "Vantage Blog",
+    "source_category": "competitor_product",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "ProductObservation",
+    "published_date": "2026-11-10",
+    "first_seen": "2026-11-15",
+    "last_seen": "2026-11-15",
+    "content_hash": "b8bbcd320511132dd7e85fba57ac7183ddc527e2cc6c0228697948c9ea71d403",
     "seen_count": 1,
     "last_freshness_status": "new"
   }
