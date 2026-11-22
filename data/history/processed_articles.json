@@ -24,9 +24,9 @@
     "topic": "ProductObservation",
     "published_date": "",
     "first_seen": "2026-05-14",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "8267e008dddfe99116e69438e367346a621fe276d3e7fd11114ec47c0c7079ea",
-    "seen_count": 63,
+    "seen_count": 65,
     "last_freshness_status": "repeated"
   },
   "https://www.ecloudvalley.com/": {
@@ -39,9 +39,9 @@
     "topic": "ProductObservation",
     "published_date": "",
     "first_seen": "2026-05-14",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "ec7fdda8b14abfc79796a8937f11fd96c1935fb9b16697b8439c5083dedd2099",
-    "seen_count": 34,
+    "seen_count": 35,
     "last_freshness_status": "repeated"
   },
   "https://www.finops.org/insights/finops-for-data-center-focus/": {
@@ -159,9 +159,9 @@
     "topic": "FinOps",
     "published_date": "",
     "first_seen": "2026-05-17",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "39e5d020bf710437ae987a5a5f4ea09a6143530fc47ab65ace9e7691c9c2f696",
-    "seen_count": 29,
+    "seen_count": 30,
     "last_freshness_status": "repeated"
   },
   "https://openai.com/index/malta-chatgpt-plus-partnership": {
@@ -909,9 +909,9 @@
     "topic": "ProductObservation",
     "published_date": "",
     "first_seen": "2026-05-31",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-11-22",
     "content_hash": "ccc95ec119e94c530a140ff2420c459cb2f5bf410616c1353e5e2fe52e00114e",
-    "seen_count": 24,
+    "seen_count": 25,
     "last_freshness_status": "repeated"
   },
   "https://openai.com/index/endava-frontiers": {
@@ -3204,9 +3204,9 @@
     "topic": "FinOps",
     "published_date": "2026-08-25",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "4711957057a02d54a93eecb47031dc28a3a8f315705216b05eb2a6dd7ae85664",
-    "seen_count": 12,
+    "seen_count": 13,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/linear-notion-github-mcp": {
@@ -4284,9 +4284,9 @@
     "topic": "FinOps",
     "published_date": "2026-10-06",
     "first_seen": "2026-10-11",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "e88d98f97b3b4780895f001d792c99d5dfd3249f1b1aca11b181777e8d577368",
-    "seen_count": 6,
+    "seen_count": 7,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/litellm-token-allocation": {
@@ -4374,10 +4374,10 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "fb69eb4063f0113511464f951185c5ee19a85115d584876819c5a061def97802",
-    "seen_count": 2,
-    "last_freshness_status": "updated"
+    "seen_count": 3,
+    "last_freshness_status": "repeated"
   },
   "https://cloud.google.com/blog/topics/startups/what-the-gemini-agent-means-for-startups": {
     "title": "Small and Medium BusinessesWhat the Gemini agent means for startupsBy Darren Mowry • 6-minute read",
@@ -4554,9 +4554,9 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-10-25",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "7b4586999e1f24434fbcd2b29288779433e38476600eb3fcfe12d88e38510eb7",
-    "seen_count": 4,
+    "seen_count": 5,
     "last_freshness_status": "repeated"
   },
   "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
@@ -4719,9 +4719,9 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "40b191135a1697653f30083fcf972a9d81475a2517eeae0277fa1e86cad8d08a",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "repeated"
   },
   "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
@@ -4869,9 +4869,9 @@
     "topic": "FinOps",
     "published_date": "2026-10-25",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "9a65c123ae4965610489a5c1633122855e5e025d48b09dd89e5f4ab4e3733b08",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/github-copilot-costs-by-user": {
@@ -4974,10 +4974,10 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "c068b8829db97dca39d827166ca4f6292c1d5bc6b41f9c9a8592353b9ca6ee6d",
-    "seen_count": 2,
-    "last_freshness_status": "updated"
+    "seen_count": 3,
+    "last_freshness_status": "repeated"
   },
   "https://cloud.google.com/blog/products/ai-machine-learning/introducing-physical-engineerings-last-exam-for-agents": {
     "title": "AI & Machine LearningIntroducing Physical-Engineering’s Last Exam for agentsBy Google AI & Infrastructure • 4-minute read",
@@ -5154,13 +5154,13 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "80fc09af6860c7e538159bd96c5f0e6ee02f6914a975f65ee083a758d2a0015e",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-healthcare": {
-    "title": "Introducing Gemini for healthcare",
+    "title": "AI & Machine LearningIntroducing Gemini for healthcareBy Thomas Kurian • 12-minute read",
     "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-healthcare",
     "source": "Google Cloud Blog",
     "source_category": "cloud_provider",
@@ -5169,10 +5169,10 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "8b9df45aebf4145503d988249bbe7b99fb335e35b046f2cfae0a965809d34279",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max": {
     "title": "AI infrastructureOur newest TPUs: 8tx and 8i Max, built for the agentic eraBy Amin Vahdat • 8-minute read",
@@ -5214,10 +5214,10 @@
     "topic": "AI",
     "published_date": "2026-11-11",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "54b89a19f8ecf661bf7b553153b984318bf58c6206ac367f2382f68f6315f8ae",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://www.vantage.sh/blog/coreweave-cost-management": {
     "title": "Vantage Launches Support for CoreWeave Costs in Public Preview",
@@ -5229,10 +5229,10 @@
     "topic": "ProductObservation",
     "published_date": "2026-11-12",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "ca4556004018726bd88eb60ddb617bf3291c47d9803eb31424989ce971c6e708",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://www.vantage.sh/blog/togetherai-cost-management": {
     "title": "Vantage Launches Support for Together.ai Costs",
@@ -5244,10 +5244,10 @@
     "topic": "ProductObservation",
     "published_date": "2026-11-11",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-22",
     "content_hash": "10b0784c74c3655e89805ef5d600d91ba16681610215a431887b86b1ca2cdece",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://www.vantage.sh/blog/chatgpt-enterprise-costs": {
     "title": "Vantage Expands the OpenAI Integration with ChatGPT Enterprise Costs",
@@ -5261,6 +5261,216 @@
     "first_seen": "2026-11-15",
     "last_seen": "2026-11-15",
     "content_hash": "b8bbcd320511132dd7e85fba57ac7183ddc527e2cc6c0228697948c9ea71d403",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://openai.com/index/introducing-medchembench": {
+    "title": "Can AI help scientists identify promising drug candidates?",
+    "url": "https://openai.com/index/introducing-medchembench",
+    "source": "OpenAI News RSS",
+    "source_category": "official_ai",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-20",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "b1fd00bb4e071c60991aaf6404749d647bc5e9cd4081891c71296f6526a7ada1",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": {
+    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+    "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+    "source": "OpenAI News RSS",
+    "source_category": "official_ai",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-19",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "8d60cf6a5e9cdfa7b00d559d1929bfae3472fc0c0e3ee6c629e09470fefd821a",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.anthropic.com/news/ipo-close": {
+    "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+    "url": "https://www.anthropic.com/news/ipo-close",
+    "source": "Anthropic News / Blog",
+    "source_category": "official_ai",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "9dc40748e6583cd74061f8c04d0734134daff296f01127af0dc918e955cb619b",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
+    "title": "Anthropic prices initial public offering",
+    "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+    "source": "Anthropic News / Blog",
+    "source_category": "official_ai",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "77e86d5453eab459a5a7012244e7a70e8dbb6c542821be8954944096b4396f1a",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold": {
+    "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "5ef3c0557e1aed91309f7746cb7ac2e9705be44e52eb1331033fc818ae725d20",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/": {
+    "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
+    "url": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
+    "source": "Microsoft Azure Blog RSS",
+    "source_category": "cloud_provider",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-17",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "876b227f07d935327827169e01c341ac55ace3109e17d4006b41bed3360969cc",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/": {
+    "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+    "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+    "source": "Microsoft Azure Blog RSS",
+    "source_category": "cloud_provider",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-17",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "aeae02e53a334620d2287c211fc726c148c25e668d0e4294d84e4390cf256c1e",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/": {
+    "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
+    "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+    "source": "Microsoft Azure Blog RSS",
+    "source_category": "cloud_provider",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-17",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "19fbd9755792d019b6191560f3beb290eafc546ce3528aa56299989d31ee1a58",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/": {
+    "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+    "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+    "source": "Microsoft Azure Blog RSS",
+    "source_category": "cloud_provider",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-11-17",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "02c03f2f87260f2332200813321b663f33832ef6b6b58c7dfbf592b9cc9d3da7",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://aws.amazon.com/blogs/aws-cloud-financial-management/ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview/": {
+    "title": "Ask AWS FinOps Agent resource-level cost questions with AWS Billing and Cost Management Data Hub (preview)",
+    "url": "https://aws.amazon.com/blogs/aws-cloud-financial-management/ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview/",
+    "source": "AWS Cloud Financial Management Blog",
+    "source_category": "cloud_cost",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "FinOps",
+    "published_date": "2026-11-20",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "d738cfe32db39f3adec654b1df9bbb62e11d86e53c870f5928b4284d56248cdb",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://aws.amazon.com/blogs/aws-cloud-financial-management/globalfoundriess-journey-to-building-a-finops-operating-model-on-aws/": {
+    "title": "GlobalFoundries’s journey to building a FinOps operating model on AWS",
+    "url": "https://aws.amazon.com/blogs/aws-cloud-financial-management/globalfoundriess-journey-to-building-a-finops-operating-model-on-aws/",
+    "source": "AWS Cloud Financial Management Blog",
+    "source_category": "cloud_cost",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "FinOps",
+    "published_date": "2026-11-17",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "ca989a5da1d038f27655212eb8e246d9bd348034508a9477cdd392b5bea1aeaf",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.vantage.sh/blog/vantage-tokenomics": {
+    "title": "Introducing Vantage Tokenomics: Measure and Optimize Token Spend",
+    "url": "https://www.vantage.sh/blog/vantage-tokenomics",
+    "source": "Vantage Blog",
+    "source_category": "competitor_product",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "ProductObservation",
+    "published_date": "2026-11-18",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "077d6d35c68b77764c1bc1501ac84af3702443a6be4bd0938ab8cfe18c9653ff",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.vantage.sh/blog/inference-allocation": {
+    "title": "Vantage Launches Inference Allocation",
+    "url": "https://www.vantage.sh/blog/inference-allocation",
+    "source": "Vantage Blog",
+    "source_category": "competitor_product",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "ProductObservation",
+    "published_date": "2026-11-17",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "4deca5062c126640b4d7a272c87b7fe938eed66580e4738b9a9a01b8ef77d2b6",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.vantage.sh/blog/bifrost-token-allocation": {
+    "title": "Vantage Launches Token Allocation Support for Bifrost",
+    "url": "https://www.vantage.sh/blog/bifrost-token-allocation",
+    "source": "Vantage Blog",
+    "source_category": "competitor_product",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "ProductObservation",
+    "published_date": "2026-11-16",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "content_hash": "0144ab84c1eeeb620a8fe0ddcbc490200474e45bdcb579fc4c3e1904ede06d19",
     "seen_count": 1,
     "last_freshness_status": "new"
   }
