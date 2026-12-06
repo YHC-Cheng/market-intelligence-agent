@@ -39,9 +39,9 @@
     "web_mode": "static",
     "published_date": "",
     "first_seen": "2026-05-14",
-    "last_seen": "2026-11-29",
-    "seen_count": 67,
-    "content_hash": "a9e65fdca4d3827a982428021fd6f14a8de2eb743b743f3f4e7ad67410f8f233",
+    "last_seen": "2026-12-06",
+    "seen_count": 69,
+    "content_hash": "7460753f90d4e02ffb0852834cc45c38e6f8d2fbcc5e8f158033c6311baff85b",
     "freshness_status": "repeated",
     "summary": "This resource from IBM highlights key insights and educational sessions focused on emerging technologies, specifically addressing how organizations can scale AI with future-proof architectures, leverage AI pair programming to improve developer productivity, and prepare for the quantum computing revolution.",
     "key_points": [
@@ -64,7 +64,7 @@
     "problem_solved": "None",
     "reason": "The content of the article is generic boilerplate marketing text, discussing quantum computing and AI pair programming. Despite the title, it contains no information regarding IBM Cloudability, Apptio, or FinOps.",
     "tags": [],
-    "updated_at": "2026-11-29T23:32:50"
+    "updated_at": "2026-12-06T23:50:12"
   },
   "https://www.ecloudvalley.com/": {
     "url": "https://www.ecloudvalley.com/",
@@ -76,8 +76,8 @@
     "web_mode": "static",
     "published_date": "",
     "first_seen": "2026-05-14",
-    "last_seen": "2026-11-29",
-    "seen_count": 36,
+    "last_seen": "2026-12-06",
+    "seen_count": 37,
     "content_hash": "ec7fdda8b14abfc79796a8937f11fd96c1935fb9b16697b8439c5083dedd2099",
     "freshness_status": "repeated",
     "summary": "",
@@ -97,7 +97,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:32:50"
+    "updated_at": "2026-12-06T23:50:12"
   },
   "https://www.vantage.sh/blog/ai-token-budgeting": {
     "url": "https://www.vantage.sh/blog/ai-token-budgeting",
@@ -376,8 +376,8 @@
     "web_mode": "static",
     "published_date": "",
     "first_seen": "2026-05-17",
-    "last_seen": "2026-11-29",
-    "seen_count": 31,
+    "last_seen": "2026-12-06",
+    "seen_count": 32,
     "content_hash": "39e5d020bf710437ae987a5a5f4ea09a6143530fc47ab65ace9e7691c9c2f696",
     "freshness_status": "repeated",
     "summary": "",
@@ -397,7 +397,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:27:43"
+    "updated_at": "2026-12-06T23:45:06"
   },
   "https://www.vantage.sh/blog/snowflake-data-sharing": {
     "url": "https://www.vantage.sh/blog/snowflake-data-sharing",
@@ -1250,8 +1250,8 @@
     "web_mode": "listing",
     "published_date": "",
     "first_seen": "2026-05-31",
-    "last_seen": "2026-11-29",
-    "seen_count": 26,
+    "last_seen": "2026-12-06",
+    "seen_count": 27,
     "content_hash": "ccc95ec119e94c530a140ff2420c459cb2f5bf410616c1353e5e2fe52e00114e",
     "freshness_status": "repeated",
     "summary": "The provided text contains only standard website cookie consent and data privacy disclosures rather than substantive industry analysis on FinOps.",
@@ -1275,7 +1275,7 @@
     "problem_solved": "No problem-solution dynamic is presented as the text is a cookie consent policy.",
     "reason": "The content contains only generic cookie consent boilerplate language rather than the actual article content about FinOps.",
     "tags": [],
-    "updated_at": "2026-11-29T23:32:50"
+    "updated_at": "2026-12-06T23:50:12"
   },
   "https://cloud.google.com/blog/topics/developers-practitioners/build-ai-agents-faster-with-gcs-google-cloud-storage-mcp-server": {
     "url": "https://cloud.google.com/blog/topics/developers-practitioners/build-ai-agents-faster-with-gcs-google-cloud-storage-mcp-server",
@@ -4710,8 +4710,8 @@
     "web_mode": null,
     "published_date": "2026-10-06",
     "first_seen": "2026-10-11",
-    "last_seen": "2026-11-29",
-    "seen_count": 8,
+    "last_seen": "2026-12-06",
+    "seen_count": 9,
     "content_hash": "7c73dee9f895b482c8baf559e6a9ecbe337090a637f3165728d9edb666ddbeb4",
     "freshness_status": "old",
     "summary": "",
@@ -4731,7 +4731,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:27:43"
+    "updated_at": "2026-12-06T23:45:06"
   },
   "https://www.vantage.sh/blog/azure-gcp-financial-commitment-reports": {
     "url": "https://www.vantage.sh/blog/azure-gcp-financial-commitment-reports",
@@ -5304,8 +5304,8 @@
     "web_mode": null,
     "published_date": "2026-10-25",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-29",
-    "seen_count": 5,
+    "last_seen": "2026-12-06",
+    "seen_count": 6,
     "content_hash": "9a65c123ae4965610489a5c1633122855e5e025d48b09dd89e5f4ab4e3733b08",
     "freshness_status": "old",
     "summary": "",
@@ -5325,7 +5325,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:27:43"
+    "updated_at": "2026-12-06T23:45:06"
   },
   "https://www.vantage.sh/blog/github-copilot-costs-by-user": {
     "url": "https://www.vantage.sh/blog/github-copilot-costs-by-user",
@@ -5502,8 +5502,8 @@
     "web_mode": "listing",
     "published_date": "",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-29",
-    "seen_count": 3,
+    "last_seen": "2026-12-06",
+    "seen_count": 4,
     "content_hash": "80fc09af6860c7e538159bd96c5f0e6ee02f6914a975f65ee083a758d2a0015e",
     "freshness_status": "repeated",
     "summary": "",
@@ -5523,7 +5523,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:22:38"
+    "updated_at": "2026-12-06T23:39:57"
   },
   "https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-healthcare": {
     "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-healthcare",
@@ -5568,8 +5568,8 @@
     "web_mode": "listing",
     "published_date": "",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-11-29",
-    "seen_count": 4,
+    "last_seen": "2026-12-06",
+    "seen_count": 5,
     "content_hash": "fb69eb4063f0113511464f951185c5ee19a85115d584876819c5a061def97802",
     "freshness_status": "repeated",
     "summary": "",
@@ -5589,7 +5589,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:22:38"
+    "updated_at": "2026-12-06T23:39:57"
   },
   "https://cloud.google.com/blog/products/ai-machine-learning/gemini-omni-1-2-flash-generally-available": {
     "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-omni-1-2-flash-generally-available",
@@ -5733,8 +5733,8 @@
     "web_mode": "listing",
     "published_date": "",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-29",
-    "seen_count": 2,
+    "last_seen": "2026-12-06",
+    "seen_count": 3,
     "content_hash": "9dc40748e6583cd74061f8c04d0734134daff296f01127af0dc918e955cb619b",
     "freshness_status": "repeated",
     "summary": "",
@@ -5754,7 +5754,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:22:38"
+    "updated_at": "2026-12-06T23:39:57"
   },
   "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
@@ -5766,8 +5766,8 @@
     "web_mode": "listing",
     "published_date": "",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-29",
-    "seen_count": 2,
+    "last_seen": "2026-12-06",
+    "seen_count": 3,
     "content_hash": "77e86d5453eab459a5a7012244e7a70e8dbb6c542821be8954944096b4396f1a",
     "freshness_status": "repeated",
     "summary": "",
@@ -5787,7 +5787,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:22:38"
+    "updated_at": "2026-12-06T23:39:57"
   },
   "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold": {
     "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
@@ -5832,10 +5832,10 @@
     "web_mode": null,
     "published_date": "2026-11-17",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-29",
-    "seen_count": 2,
+    "last_seen": "2026-12-06",
+    "seen_count": 3,
     "content_hash": "aeae02e53a334620d2287c211fc726c148c25e668d0e4294d84e4390cf256c1e",
-    "freshness_status": "repeated",
+    "freshness_status": "old",
     "summary": "",
     "key_points": [],
     "why_it_matters": "",
@@ -5853,7 +5853,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:22:38"
+    "updated_at": "2026-12-06T23:39:57"
   },
   "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/": {
     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
@@ -5865,10 +5865,10 @@
     "web_mode": null,
     "published_date": "2026-11-17",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-29",
-    "seen_count": 2,
+    "last_seen": "2026-12-06",
+    "seen_count": 3,
     "content_hash": "19fbd9755792d019b6191560f3beb290eafc546ce3528aa56299989d31ee1a58",
-    "freshness_status": "repeated",
+    "freshness_status": "old",
     "summary": "",
     "key_points": [],
     "why_it_matters": "",
@@ -5886,7 +5886,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:22:38"
+    "updated_at": "2026-12-06T23:39:57"
   },
   "https://aws.amazon.com/blogs/aws-cloud-financial-management/ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview/": {
     "url": "https://aws.amazon.com/blogs/aws-cloud-financial-management/ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview/",
@@ -5898,10 +5898,10 @@
     "web_mode": null,
     "published_date": "2026-11-20",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-29",
-    "seen_count": 2,
+    "last_seen": "2026-12-06",
+    "seen_count": 3,
     "content_hash": "d738cfe32db39f3adec654b1df9bbb62e11d86e53c870f5928b4284d56248cdb",
-    "freshness_status": "repeated",
+    "freshness_status": "old",
     "summary": "",
     "key_points": [],
     "why_it_matters": "",
@@ -5919,7 +5919,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:27:43"
+    "updated_at": "2026-12-06T23:45:06"
   },
   "https://aws.amazon.com/blogs/aws-cloud-financial-management/globalfoundriess-journey-to-building-a-finops-operating-model-on-aws/": {
     "url": "https://aws.amazon.com/blogs/aws-cloud-financial-management/globalfoundriess-journey-to-building-a-finops-operating-model-on-aws/",
@@ -5931,10 +5931,10 @@
     "web_mode": null,
     "published_date": "2026-11-17",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-29",
-    "seen_count": 2,
+    "last_seen": "2026-12-06",
+    "seen_count": 3,
     "content_hash": "ca989a5da1d038f27655212eb8e246d9bd348034508a9477cdd392b5bea1aeaf",
-    "freshness_status": "repeated",
+    "freshness_status": "old",
     "summary": "",
     "key_points": [],
     "why_it_matters": "",
@@ -5952,7 +5952,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:27:43"
+    "updated_at": "2026-12-06T23:45:06"
   },
   "https://www.vantage.sh/blog/vantage-tokenomics": {
     "url": "https://www.vantage.sh/blog/vantage-tokenomics",
@@ -5964,10 +5964,10 @@
     "web_mode": null,
     "published_date": "2026-11-18",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-29",
-    "seen_count": 2,
+    "last_seen": "2026-12-06",
+    "seen_count": 3,
     "content_hash": "077d6d35c68b77764c1bc1501ac84af3702443a6be4bd0938ab8cfe18c9653ff",
-    "freshness_status": "repeated",
+    "freshness_status": "old",
     "summary": "",
     "key_points": [],
     "why_it_matters": "",
@@ -5985,7 +5985,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:32:50"
+    "updated_at": "2026-12-06T23:50:12"
   },
   "https://www.vantage.sh/blog/inference-allocation": {
     "url": "https://www.vantage.sh/blog/inference-allocation",
@@ -5997,10 +5997,10 @@
     "web_mode": null,
     "published_date": "2026-11-17",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-29",
-    "seen_count": 2,
+    "last_seen": "2026-12-06",
+    "seen_count": 3,
     "content_hash": "4deca5062c126640b4d7a272c87b7fe938eed66580e4738b9a9a01b8ef77d2b6",
-    "freshness_status": "repeated",
+    "freshness_status": "old",
     "summary": "",
     "key_points": [],
     "why_it_matters": "",
@@ -6018,7 +6018,7 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:32:50"
+    "updated_at": "2026-12-06T23:50:12"
   },
   "https://www.vantage.sh/blog/bifrost-token-allocation": {
     "url": "https://www.vantage.sh/blog/bifrost-token-allocation",
@@ -6030,9 +6030,108 @@
     "web_mode": null,
     "published_date": "2026-11-16",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-29",
-    "seen_count": 2,
+    "last_seen": "2026-12-06",
+    "seen_count": 3,
     "content_hash": "0144ab84c1eeeb620a8fe0ddcbc490200474e45bdcb579fc4c3e1904ede06d19",
+    "freshness_status": "old",
+    "summary": "",
+    "key_points": [],
+    "why_it_matters": "",
+    "summary_status": "skipped",
+    "failure_reason": null,
+    "failure_message": null,
+    "score": 0,
+    "recommendation": "Exclude",
+    "relevance": 0,
+    "use_case_clarity": 0,
+    "problem_solution_fit": 0,
+    "actionability": 0,
+    "credibility_novelty": 0,
+    "use_case": "",
+    "problem_solved": "",
+    "reason": "",
+    "tags": [],
+    "updated_at": "2026-12-06T23:50:12"
+  },
+  "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/": {
+    "url": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
+    "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
+    "topic": "AI",
+    "source": "Microsoft Azure Blog RSS",
+    "source_category": "cloud_provider",
+    "source_type": "rss",
+    "web_mode": null,
+    "published_date": "2026-11-17",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-12-06",
+    "seen_count": 3,
+    "content_hash": "67629f6c3e9678caa1147f0fdbf464693f8f0d3cb2ce471f1bffdaa29b143210",
+    "freshness_status": "old",
+    "summary": "",
+    "key_points": [],
+    "why_it_matters": "",
+    "summary_status": "skipped",
+    "failure_reason": null,
+    "failure_message": null,
+    "score": 0,
+    "recommendation": "Exclude",
+    "relevance": 0,
+    "use_case_clarity": 0,
+    "problem_solution_fit": 0,
+    "actionability": 0,
+    "credibility_novelty": 0,
+    "use_case": "",
+    "problem_solved": "",
+    "reason": "",
+    "tags": [],
+    "updated_at": "2026-12-06T23:39:57"
+  },
+  "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/": {
+    "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+    "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+    "topic": "AI",
+    "source": "Microsoft Azure Blog RSS",
+    "source_category": "cloud_provider",
+    "source_type": "rss",
+    "web_mode": null,
+    "published_date": "2026-11-17",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-12-06",
+    "seen_count": 3,
+    "content_hash": "419c827c68dd3e791c2e0c1a564408a7923e23260b3b728a7dc45fa4606d6f58",
+    "freshness_status": "old",
+    "summary": "",
+    "key_points": [],
+    "why_it_matters": "",
+    "summary_status": "skipped",
+    "failure_reason": null,
+    "failure_message": null,
+    "score": 0,
+    "recommendation": "Exclude",
+    "relevance": 0,
+    "use_case_clarity": 0,
+    "problem_solution_fit": 0,
+    "actionability": 0,
+    "credibility_novelty": 0,
+    "use_case": "",
+    "problem_solved": "",
+    "reason": "",
+    "tags": [],
+    "updated_at": "2026-12-06T23:39:57"
+  },
+  "https://www.vantage.sh/blog/openrouter-cost-observability": {
+    "url": "https://www.vantage.sh/blog/openrouter-cost-observability",
+    "title": "OpenRouter Adds Vantage as a Native Observability Destination: Get Real-Time AI Spend in Vantage Tokenomics",
+    "topic": "ProductObservation",
+    "source": "Vantage Blog",
+    "source_category": "competitor_product",
+    "source_type": "rss",
+    "web_mode": null,
+    "published_date": "2026-11-24",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-12-06",
+    "seen_count": 2,
+    "content_hash": "87773a630593baed30b46e1774cd986c2994fb2bddb8821281dbcde236e6e3c1",
     "freshness_status": "repeated",
     "summary": "",
     "key_points": [],
@@ -6051,6 +6150,6 @@
     "problem_solved": "",
     "reason": "",
     "tags": [],
-    "updated_at": "2026-11-29T23:32:50"
+    "updated_at": "2026-12-06T23:50:12"
   }
 }
