@@ -24,9 +24,9 @@
     "topic": "ProductObservation",
     "published_date": "",
     "first_seen": "2026-05-14",
-    "last_seen": "2026-12-06",
-    "content_hash": "7460753f90d4e02ffb0852834cc45c38e6f8d2fbcc5e8f158033c6311baff85b",
-    "seen_count": 69,
+    "last_seen": "2026-12-14",
+    "content_hash": "b7e14033bda53127b9bed79ccd7e34602dbdfd5b48012a092f13929a2841aa77",
+    "seen_count": 71,
     "last_freshness_status": "repeated"
   },
   "https://www.ecloudvalley.com/": {
@@ -39,9 +39,9 @@
     "topic": "ProductObservation",
     "published_date": "",
     "first_seen": "2026-05-14",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "ec7fdda8b14abfc79796a8937f11fd96c1935fb9b16697b8439c5083dedd2099",
-    "seen_count": 37,
+    "seen_count": 38,
     "last_freshness_status": "repeated"
   },
   "https://www.finops.org/insights/finops-for-data-center-focus/": {
@@ -159,9 +159,9 @@
     "topic": "FinOps",
     "published_date": "",
     "first_seen": "2026-05-17",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "39e5d020bf710437ae987a5a5f4ea09a6143530fc47ab65ace9e7691c9c2f696",
-    "seen_count": 32,
+    "seen_count": 33,
     "last_freshness_status": "repeated"
   },
   "https://openai.com/index/malta-chatgpt-plus-partnership": {
@@ -909,9 +909,9 @@
     "topic": "ProductObservation",
     "published_date": "",
     "first_seen": "2026-05-31",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "ccc95ec119e94c530a140ff2420c459cb2f5bf410616c1353e5e2fe52e00114e",
-    "seen_count": 27,
+    "seen_count": 28,
     "last_freshness_status": "repeated"
   },
   "https://openai.com/index/endava-frontiers": {
@@ -4284,9 +4284,9 @@
     "topic": "FinOps",
     "published_date": "2026-10-06",
     "first_seen": "2026-10-11",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "7c73dee9f895b482c8baf559e6a9ecbe337090a637f3165728d9edb666ddbeb4",
-    "seen_count": 9,
+    "seen_count": 10,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/litellm-token-allocation": {
@@ -5304,9 +5304,9 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "9dc40748e6583cd74061f8c04d0734134daff296f01127af0dc918e955cb619b",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "repeated"
   },
   "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
@@ -5319,9 +5319,9 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "77e86d5453eab459a5a7012244e7a70e8dbb6c542821be8954944096b4396f1a",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "repeated"
   },
   "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold": {
@@ -5349,9 +5349,9 @@
     "topic": "AI",
     "published_date": "2026-11-17",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "67629f6c3e9678caa1147f0fdbf464693f8f0d3cb2ce471f1bffdaa29b143210",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "old"
   },
   "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/": {
@@ -5364,9 +5364,9 @@
     "topic": "AI",
     "published_date": "2026-11-17",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "aeae02e53a334620d2287c211fc726c148c25e668d0e4294d84e4390cf256c1e",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "old"
   },
   "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/": {
@@ -5379,9 +5379,9 @@
     "topic": "AI",
     "published_date": "2026-11-17",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "19fbd9755792d019b6191560f3beb290eafc546ce3528aa56299989d31ee1a58",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "old"
   },
   "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/": {
@@ -5409,9 +5409,9 @@
     "topic": "FinOps",
     "published_date": "2026-11-20",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "d738cfe32db39f3adec654b1df9bbb62e11d86e53c870f5928b4284d56248cdb",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "old"
   },
   "https://aws.amazon.com/blogs/aws-cloud-financial-management/globalfoundriess-journey-to-building-a-finops-operating-model-on-aws/": {
@@ -5424,9 +5424,9 @@
     "topic": "FinOps",
     "published_date": "2026-11-17",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "ca989a5da1d038f27655212eb8e246d9bd348034508a9477cdd392b5bea1aeaf",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/vantage-tokenomics": {
@@ -5439,9 +5439,9 @@
     "topic": "ProductObservation",
     "published_date": "2026-11-18",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-06",
-    "content_hash": "077d6d35c68b77764c1bc1501ac84af3702443a6be4bd0938ab8cfe18c9653ff",
-    "seen_count": 3,
+    "last_seen": "2026-12-14",
+    "content_hash": "9e1edc969cfe4713b4419dde1c39d50752b952498f64d25e083b0fdfb970f429",
+    "seen_count": 4,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/inference-allocation": {
@@ -5454,9 +5454,9 @@
     "topic": "ProductObservation",
     "published_date": "2026-11-17",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "4deca5062c126640b4d7a272c87b7fe938eed66580e4738b9a9a01b8ef77d2b6",
-    "seen_count": 3,
+    "seen_count": 4,
     "last_freshness_status": "old"
   },
   "https://www.vantage.sh/blog/bifrost-token-allocation": {
@@ -5499,10 +5499,10 @@
     "topic": "ProductObservation",
     "published_date": "2026-11-24",
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "87773a630593baed30b46e1774cd986c2994fb2bddb8821281dbcde236e6e3c1",
-    "seen_count": 2,
-    "last_freshness_status": "repeated"
+    "seen_count": 3,
+    "last_freshness_status": "old"
   },
   "https://www.cloudzero.com/blog/ai-budget-planning/": {
     "title": "AI budget planning in FY2027: the money is coming out of software",
@@ -5604,10 +5604,10 @@
     "topic": "AI",
     "published_date": "",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "7c77b05d5e538a849b466595807257918c95303e0d02f5fa51eb2b653a61d84b",
-    "seen_count": 1,
-    "last_freshness_status": "new"
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
   },
   "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services": {
     "title": "Public SectorGoogle achieves approval for NATO restricted workloads across cloud and AI servicesBy Tara Brady • 3-minute read",
@@ -5649,8 +5649,158 @@
     "topic": "ProductObservation",
     "published_date": "2026-12-01",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-14",
     "content_hash": "36b4b34643ce3154115036bb3fc035ff1ced2afcfb1d0814bee06c91b367b573",
+    "seen_count": 2,
+    "last_freshness_status": "repeated"
+  },
+  "https://www.anthropic.com/news/risk-report-updates": {
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "source": "Anthropic News / Blog",
+    "source_category": "official_ai",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "content_hash": "e04c0651b68366f5f0de43a15f57c89a930356bc2f5ba9178857a3a5cfc9b74a",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent": {
+    "title": "Scaling the Gemini agent for every business",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "content_hash": "448c45b790738cd79e3b852b9484ef3824903e44a545d18dd24b75bc234347d1",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover": {
+    "title": "Security & IdentityPractical steps to harden your cloud against machine-speed account takeoverBy Chris Betz • 15-minute read",
+    "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "content_hash": "d21d5a87a47cb3cc45fa29c845802ca2abd5158e9ced5b777c180be3916036d2",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/topics/public-sector/securing-the-agentic-era-against-complex-threats": {
+    "title": "Public SectorSecuring the agentic era against complex threatsBy Ron Bushar • 3-minute read",
+    "url": "https://cloud.google.com/blog/topics/public-sector/securing-the-agentic-era-against-complex-threats",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "content_hash": "53424bd1dda0715638a4fa7c6b75fbfeb09104205db45cf23f65c7cc7165c287",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month": {
+    "title": "AI & Machine LearningThe latest governance, cost efficiency, and platform updates in GeminiBy Mike Clark • 10-minute read",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "content_hash": "8f47c1f459634e2db6fccc99688a3ad15429625e0b5d056a21ddc948fcb0e9d5",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3": {
+    "title": "AI & Machine LearningIntroducing Nano Banana 3: Precision and control over every image, at enterprise scaleBy Stanley Tack • 5-minute read",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
+    "source": "Google Cloud Blog",
+    "source_category": "cloud_provider",
+    "source_type": "web",
+    "web_mode": "listing",
+    "topic": "AI",
+    "published_date": "",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "content_hash": "783ea4a9b5257e3d6163e8ae3de5993545a9f6fe6f96bdcbaeda3e8394a1da0d",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/": {
+    "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+    "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+    "source": "Microsoft Azure Blog RSS",
+    "source_category": "cloud_provider",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "AI",
+    "published_date": "2026-12-09",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "content_hash": "821263b50b6c98dc9d1e0db905e68c107c9268db3ecb8177fa00889872778605",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://aws.amazon.com/blogs/aws-cloud-financial-management/aws-cloud-financial-management-key-2026-reinvent-launches-to-turbocharge-your-finops-practice/": {
+    "title": "AWS Cloud Financial Management: Key 2026 re:Invent Launches to Turbocharge Your FinOps Practice",
+    "url": "https://aws.amazon.com/blogs/aws-cloud-financial-management/aws-cloud-financial-management-key-2026-reinvent-launches-to-turbocharge-your-finops-practice/",
+    "source": "AWS Cloud Financial Management Blog",
+    "source_category": "cloud_cost",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "FinOps",
+    "published_date": "2026-12-09",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "content_hash": "69f727c02fd6d93633f52b8e915dc3700e620b253ce1e166ca321885ee2ec61c",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://aws.amazon.com/blogs/aws-cloud-financial-management/ai-cost-governance/": {
+    "title": "Announcing AI cost governance in AWS Billing and Cost Management",
+    "url": "https://aws.amazon.com/blogs/aws-cloud-financial-management/ai-cost-governance/",
+    "source": "AWS Cloud Financial Management Blog",
+    "source_category": "cloud_cost",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "FinOps",
+    "published_date": "2026-12-09",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "content_hash": "1da489f5bd61c25081cea98223345910c73647ef5dddddb93e2633b1c6e53173",
+    "seen_count": 1,
+    "last_freshness_status": "new"
+  },
+  "https://www.vantage.sh/blog/dashboard-quick-filters": {
+    "title": "Vantage Launches Quick Filters for Dashboards",
+    "url": "https://www.vantage.sh/blog/dashboard-quick-filters",
+    "source": "Vantage Blog",
+    "source_category": "competitor_product",
+    "source_type": "rss",
+    "web_mode": null,
+    "topic": "ProductObservation",
+    "published_date": "2026-12-10",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "content_hash": "7f0331612734b0c6f238abced77f05d8cead163b3fea9195187fbd9c68279f41",
     "seen_count": 1,
     "last_freshness_status": "new"
   }
